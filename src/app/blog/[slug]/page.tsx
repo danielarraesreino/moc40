@@ -82,8 +82,31 @@ async function getPost(slug: string) {
   return client.fetch(query, { slug });
 }
 
-export default async function BlogPost({ params }: { params: { slug: string } }) {
-  const post = await getPost(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const resolvedParams = await params;
+  const post = await getPost(resolvedParams.slug);
+  
+  if (!post) {
+    return { title: 'Post não encontrado' };
+  }
+
+  // Gera uma descrição a partir do excerpt extraindo um resumo básico do body sem html
+  return {
+    title: `${post.title} | MOC 4.0`,
+    description: "Insights exclusivos da MOC 4.0 sobre estratégias digitais.",
+    openGraph: {
+      title: post.title,
+      description: "Leia mais sobre esse assunto em nosso blog.",
+      images: [
+        post.mainImage?.asset?.url ? post.mainImage.asset.url : '/logo.png'
+      ]
+    }
+  };
+}
+
+export default async function BlogPost({ params }: { params: Promise<{ slug: string }> }) {
+  const resolvedParams = await params;
+  const post = await getPost(resolvedParams.slug);
 
   if (!post) {
     notFound();

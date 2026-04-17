@@ -3,6 +3,13 @@ import Link from 'next/link';
 import { client } from '@/sanity/lib/client';
 import { ArrowRight, Calendar } from 'lucide-react';
 
+import { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Blog MOC 4.0 | Estratégias Digitais para Negócios',
+  description: 'Insights práticos sobre inteligência artificial, SEO e crescimento digital aplicados ao seu negócio local.',
+};
+
 export const revalidate = 60; // Revalidate every 60 seconds
 
 async function getPosts() {
