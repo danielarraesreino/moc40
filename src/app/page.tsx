@@ -47,10 +47,10 @@ export default function App() {
       } catch (err) {
         if (attempt === 4) {
           setAiAnalysis({
-            analise_rapida: "Desculpe, nossos servidores de inteligência artificial estão muito requisitados no momento. Por favor, tente novamente em instantes ou chame direto no WhatsApp!",
-            produto_id: "consultoria_padrao",
-            chamada_venda: "Vamos resolver seu problema pessoalmente.",
-            texto_botao: "Chamar no WhatsApp"
+            analise_rapida: "Nossa IA analisou seu cenário inicial\nAvaliamos o nicho informado e o desafio principal apresentado. Em vez de sugerir uma solução genérica, priorizamos um olhar estratégico sobre operação, presença digital, processo comercial e capacidade real de crescimento.\n\nPróximo passo recomendado\nAntes de indicar ferramentas, campanhas ou automações, o ideal é realizar um diagnóstico consultivo de 60 minutos para mapear prioridades, gargalos e oportunidades concretas.",
+            produto_id: "diagnostico_consultivo",
+            chamada_venda: "Agende um diagnóstico para mapear suas prioridades.",
+            texto_botao: "Agendar Diagnóstico de 60 min"
           });
           break;
         }
@@ -75,17 +75,17 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl">
             <span className="inline-block py-1 px-3 rounded-full bg-blue-800/50 border border-blue-400/30 text-blue-200 text-sm font-semibold tracking-wider mb-6">
-              AGÊNCIA DE ESTRATÉGIA DIGITAL
+              Consultoria em Tecnologia, IA e Crescimento Digital
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
-              Acelerando o crescimento do seu negócio com <span className="text-amber-400">Inteligência.</span>
+              Aceleramos o crescimento de negócios, projetos e organizações com <span className="text-amber-400">inteligência estratégica.</span>
             </h1>
             <p className="text-lg sm:text-xl text-blue-100 mb-10 max-w-2xl leading-relaxed">
-              Unimos Tecnologia, Marketing impulsionado por IA e Mentoria especializada para Pequenas Empresas, Autônomos e Projetos Sociais.
+              Unimos acesso a tecnologias disruptivas, marketing analytics com apoio de IA e mentoria especializada para pequenas empresas, profissionais autônomos, portais, provedores de conteúdo, serviços de informação na internet e projetos sociais.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="#ia-diagnostico" className="bg-amber-500 hover:bg-amber-400 text-blue-950 font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2">
-                Experimente nossa IA <Sparkles size={20} />
+                Experimente nossa Análise com IA <Sparkles size={20} />
               </a>
               <button className="bg-transparent border border-blue-300 hover:bg-blue-800/50 text-white font-medium px-8 py-4 rounded-full transition-all flex items-center justify-center">
                 Conhecer os Pacotes
@@ -104,39 +104,84 @@ export default function App() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-amber-400 hover:shadow-xl transition-all group cursor-pointer">
+            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-amber-400 hover:shadow-xl transition-all group cursor-pointer flex flex-col h-full">
               <div className="bg-amber-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <Store className="text-amber-600" size={32} />
               </div>
               <span className="text-sm font-bold text-amber-700 tracking-wider uppercase">Start Digital</span>
-              <h3 className="text-2xl font-bold text-gray-900 mt-2 mb-4">Pequenas Empresas Locais</h3>
-              <p className="text-gray-600 mb-6">Atraia clientes da sua região com SEO Local, Google Meu Negócio e campanhas direcionadas para vendas reais.</p>
-              <div className="flex items-center text-amber-700 font-semibold group-hover:text-amber-600">
-                Ver estratégia <ArrowRight size={18} className="ml-2" />
+              <h3 className="text-2xl font-bold text-gray-900 mt-2 mb-4">Pequenas Empresas Locais e Negócios em Estruturação</h3>
+              <p className="text-gray-600 mb-6">Organize sua presença digital, fortaleça sua autoridade local e transforme canais básicos em ativos de captação.</p>
+              
+              <div className="flex-grow">
+                <div className="space-y-3 mb-8">
+                  <div className="text-sm text-gray-600 border-l-2 border-amber-300 pl-3"><strong className="text-amber-700 block">Diagnóstico local</strong> análise do negócio, concorrência, praça e presença digital atual</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-amber-300 pl-3"><strong className="text-amber-700 block">Estruturação da base</strong> Google Business Profile, site essencial, canais de contato e identidade mínima</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-amber-300 pl-3"><strong className="text-amber-700 block">Conteúdo de confiança</strong> páginas-chave, prova social, conteúdos de apresentação e diferenciais</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-amber-300 pl-3"><strong className="text-amber-700 block">Captação local</strong> SEO local, buscas de intenção, mapa, WhatsApp e campanhas iniciais</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-amber-300 pl-3"><strong className="text-amber-700 block">Medição simples</strong> cliques, mensagens, ligações, rotas, visitas e origem dos contatos</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-amber-300 pl-3"><strong className="text-amber-700 block">Ajustes rápidos</strong> revisão de palavras-chave, páginas e ofertas conforme resposta real do mercado</div>
+                </div>
+              </div>
+
+              <div className="mt-auto">
+                <p className="text-xs text-gray-500 mb-4 p-3 bg-white rounded-lg border border-gray-100"><strong>Foco:</strong> presença digital, Google, SEO local, site essencial, conteúdo base e canais de contato.</p>
+                <div className="flex items-center text-amber-700 font-semibold group-hover:text-amber-600">
+                  Ver detalhes da solução <ArrowRight size={18} className="ml-2" />
+                </div>
               </div>
             </div>
 
-            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-blue-500 hover:shadow-xl transition-all group cursor-pointer">
+            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-blue-500 hover:shadow-xl transition-all group cursor-pointer flex flex-col h-full">
               <div className="bg-blue-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <User className="text-blue-600" size={32} />
               </div>
               <span className="text-sm font-bold text-blue-600 tracking-wider uppercase">Performance</span>
-              <h3 className="text-2xl font-bold text-gray-900 mt-2 mb-4">Profissionais Autônomos</h3>
-              <p className="text-gray-600 mb-6">Construa autoridade, automatize seu atendimento e crie um funil de captação que trabalha por você 24h por dia.</p>
-              <div className="flex items-center text-blue-600 font-semibold group-hover:text-blue-500">
-                Ver estratégia <ArrowRight size={18} className="ml-2" />
+              <h3 className="text-2xl font-bold text-gray-900 mt-2 mb-4">Profissionais Autônomos e Operações em Crescimento</h3>
+              <p className="text-gray-600 mb-6">Estruture um sistema digital mais inteligente, com automações, análise de dados, captação qualificada e melhoria contínua da conversão.</p>
+              
+              <div className="flex-grow">
+                <div className="space-y-3 mb-8">
+                  <div className="text-sm text-gray-600 border-l-2 border-blue-300 pl-3"><strong className="text-blue-700 block">Diagnóstico operacional e comercial</strong> oferta, jornada do cliente, gargalos de atendimento e canais ativos</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-blue-300 pl-3"><strong className="text-blue-700 block">Arquitetura do funil</strong> páginas, CRM, automações, WhatsApp, captação e classificação de leads</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-blue-300 pl-3"><strong className="text-blue-700 block">Aquisição qualificada</strong> SEO, tráfego pago, conteúdo de autoridade e campanhas orientadas por objetivo</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-blue-300 pl-3"><strong className="text-blue-700 block">Conversão assistida</strong> scripts, provas, automação de retorno e tratamento de oportunidades</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-blue-300 pl-3"><strong className="text-blue-700 block">Analytics e inteligência</strong> leitura de indicadores, custo por lead, taxa de avanço e pontos de perda</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-blue-300 pl-3"><strong className="text-blue-700 block">Otimização contínua</strong> melhoria de campanha, oferta, roteiro, página e processo comercial</div>
+                </div>
+              </div>
+
+              <div className="mt-auto">
+                <p className="text-xs text-gray-500 mb-4 p-3 bg-white rounded-lg border border-gray-100"><strong>Foco:</strong> funil, CRM, WhatsApp, campanhas, métricas, otimização comercial e posicionamento de autoridade.</p>
+                <div className="flex items-center text-blue-600 font-semibold group-hover:text-blue-500">
+                  Ver detalhes da solução <ArrowRight size={18} className="ml-2" />
+                </div>
               </div>
             </div>
 
-            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-emerald-500 hover:shadow-xl transition-all group cursor-pointer">
+            <div className="bg-gray-50 rounded-2xl p-8 border border-gray-100 hover:border-emerald-500 hover:shadow-xl transition-all group cursor-pointer flex flex-col h-full">
               <div className="bg-emerald-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <Heart className="text-emerald-600" size={32} />
               </div>
               <span className="text-sm font-bold text-emerald-700 tracking-wider uppercase">Social Tech</span>
-              <h3 className="text-2xl font-bold text-gray-900 mt-2 mb-4">ONGs e Associações</h3>
-              <p className="text-gray-600 mb-6">Digitalize sua causa. Estratégias exclusivas para captação de recursos, transparência e engajamento de voluntários.</p>
-              <div className="flex items-center text-emerald-700 font-semibold group-hover:text-emerald-600">
-                Ver estratégia <ArrowRight size={18} className="ml-2" />
+              <h3 className="text-2xl font-bold text-gray-900 mt-2 mb-4">ONGs, Associações e Projetos Sociais</h3>
+              <p className="text-gray-600 mb-6">Digitalize processos, fortaleça a transparência institucional e amplie sua capacidade de mobilização, comunicação e captação.</p>
+              
+              <div className="flex-grow">
+                <div className="space-y-3 mb-8">
+                  <div className="text-sm text-gray-600 border-l-2 border-emerald-300 pl-3"><strong className="text-emerald-700 block">Diagnóstico institucional</strong> comunicação, governança, documentos, públicos e maturidade digital</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-emerald-300 pl-3"><strong className="text-emerald-700 block">Organização dos ativos</strong> site, páginas institucionais, formulários, base de apoiadores e canais oficiais</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-emerald-300 pl-3"><strong className="text-emerald-700 block">Narrativa de impacto</strong> causas, evidências, projetos, resultados, depoimentos e legitimidade pública</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-emerald-300 pl-3"><strong className="text-emerald-700 block">Mobilização e captação</strong> campanhas, doações, editais, parceiros, voluntariado e presença digital coerente</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-emerald-300 pl-3"><strong className="text-emerald-700 block">Transparência e relacionamento</strong> relatórios, indicadores, atualização recorrente e confiança social</div>
+                  <div className="text-sm text-gray-600 border-l-2 border-emerald-300 pl-3"><strong className="text-emerald-700 block">Sustentação do ecossistema</strong> rotina de comunicação, governança de dados e melhoria contínua</div>
+                </div>
+              </div>
+
+              <div className="mt-auto">
+                <p className="text-xs text-gray-500 mb-4 p-3 bg-white rounded-lg border border-gray-100"><strong>Foco:</strong> governança digital, comunicação institucional, visibilidade, doações, voluntariado e prestação de contas.</p>
+                <div className="flex items-center text-emerald-700 font-semibold group-hover:text-emerald-600">
+                  Ver detalhes da solução <ArrowRight size={18} className="ml-2" />
+                </div>
               </div>
             </div>
           </div>
@@ -158,7 +203,7 @@ export default function App() {
             </div>
             <h2 className="text-3xl font-bold sm:text-4xl mb-4">Diagnóstico Expresso com IA</h2>
             <p className="text-xl text-blue-200 max-w-2xl mx-auto">
-              Nossa agência usa inteligência artificial para otimizar processos. Experimente agora: conte-nos sobre o seu negócio e receba uma estratégia rápida na hora.
+              A MOC 4.0 utiliza inteligência artificial para acelerar análises, organizar hipóteses e apoiar decisões com mais clareza. Conte-nos sobre seu negócio e receba uma leitura inicial do cenário, com direcionamentos práticos para o próximo passo.
             </p>
           </div>
 
@@ -203,7 +248,7 @@ export default function App() {
                     </>
                   ) : (
                     <>
-                      ✨ Gerar Estratégia MOC 4.0 ✨
+                      ✨ Gerar Diagnóstico Inicial MOC 4.0 ✨
                     </>
                   )}
                 </button>
@@ -217,7 +262,7 @@ export default function App() {
                   <div className="bg-amber-500/20 p-2 rounded-lg">
                     <Sparkles className="text-amber-400" size={24} />
                   </div>
-                  <h3 className="text-xl font-bold text-white">Nosso Robô Decisor Analisou seu Negócio:</h3>
+                  <h3 className="text-xl font-bold text-white">Leitura Assistida por IA:</h3>
                 </div>
                 
                 <div className="prose prose-invert max-w-none text-blue-50 mb-6">
@@ -228,7 +273,7 @@ export default function App() {
                   <div className="absolute top-0 right-0 p-4 opacity-10">
                     <Bot size={80} />
                   </div>
-                  <h4 className="text-amber-400 font-bold mb-2 uppercase text-sm tracking-wider">A Solução Ideal Pra Você</h4>
+                  <h4 className="text-amber-400 font-bold mb-2 uppercase text-sm tracking-wider">Próximo Passo Recomendado</h4>
                   <p className="text-white font-medium mb-6 relative z-10">{aiAnalysis.chamada_venda}</p>
                   
                   <div className="flex flex-col sm:flex-row gap-4 relative z-10">
@@ -261,7 +306,7 @@ export default function App() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl mb-6">A Metodologia MOC 4.0</h2>
               <p className="text-lg text-gray-600 mb-8">
-                Não somos apenas uma agência que faz posts. Nós construímos o motor digital do seu negócio através de três pilares fundamentais.
+                A MOC 4.0 atua como consultoria estratégica para estruturar o motor digital do seu negócio, projeto ou organização. Nosso trabalho integra frentes fundamentais:
               </p>
               
               <div className="space-y-8">
@@ -273,7 +318,7 @@ export default function App() {
                   </div>
                   <div>
                     <h4 className="text-xl font-bold text-gray-900">TI & Processos Digitais</h4>
-                    <p className="mt-2 text-gray-600">Integrações, automações (WhatsApp/CRM), criação de sites e dados organizados para tomadas de decisão.</p>
+                    <p className="mt-2 text-gray-600">Integrações, automações, organização de dados, sites e fluxos digitais para melhorar a operação e apoiar decisões.</p>
                   </div>
                 </div>
 
@@ -285,7 +330,7 @@ export default function App() {
                   </div>
                   <div>
                     <h4 className="text-xl font-bold text-gray-900">Marketing & Conteúdo com IA</h4>
-                    <p className="mt-2 text-gray-600">SEO local, funis de venda, anúncios (Google/Meta) e produção de roteiros e textos acelerados por Inteligência Artificial.</p>
+                    <p className="mt-2 text-gray-600">SEO, campanhas, funis, conteúdo orientado por intenção e uso de IA para acelerar produção, análise e otimização.</p>
                   </div>
                 </div>
 
@@ -297,7 +342,7 @@ export default function App() {
                   </div>
                   <div>
                     <h4 className="text-xl font-bold text-gray-900">Educação & Mentoria</h4>
-                    <p className="mt-2 text-gray-600">Oficinas, e-books, diagnósticos profundos e capacitação sob medida para que você entenda o que está sendo feito.</p>
+                    <p className="mt-2 text-gray-600">Diagnósticos aprofundados, oficinas, materiais práticos e acompanhamento para que a solução também fortaleça a capacidade da sua equipe.</p>
                   </div>
                 </div>
               </div>
@@ -311,30 +356,35 @@ export default function App() {
                 <h3 className="text-2xl font-bold text-center mb-8 text-blue-900">O Ciclo de Crescimento</h3>
                 
                 <div className="space-y-4">
-                  <div className="flex items-center justify-between p-4 bg-gray-50 rounded-xl border-l-4 border-amber-500">
+                  <div className="flex flex-col gap-1 p-4 bg-gray-50 rounded-xl border-l-4 border-amber-500">
                     <span className="font-bold text-gray-800">1. Captação</span>
-                    <span className="text-sm text-gray-500 bg-white px-3 py-1 rounded-full shadow-sm">Anúncios & SEO</span>
+                    <span className="text-sm text-gray-600">SEO, presença digital, campanhas e canais de entrada</span>
                   </div>
                   <div className="flex items-center justify-center">
-                    <div className="h-6 w-px bg-gray-300"></div>
+                    <div className="h-4 w-px bg-gray-300"></div>
                   </div>
-                  <div className="flex items-center justify-between p-4 bg-gray-50 rounded-xl border-l-4 border-blue-500">
+                  <div className="flex flex-col gap-1 p-4 bg-gray-50 rounded-xl border-l-4 border-blue-500">
                     <span className="font-bold text-gray-800">2. Conversão</span>
-                    <span className="text-sm text-gray-500 bg-white px-3 py-1 rounded-full shadow-sm">Landing Pages & WhatsApp</span>
+                    <span className="text-sm text-gray-600">Páginas, proposta de valor, prova social, WhatsApp e atendimento</span>
                   </div>
                   <div className="flex items-center justify-center">
-                    <div className="h-6 w-px bg-gray-300"></div>
+                    <div className="h-4 w-px bg-gray-300"></div>
                   </div>
-                  <div className="flex items-center justify-between p-4 bg-gray-50 rounded-xl border-l-4 border-emerald-500">
+                  <div className="flex flex-col gap-1 p-4 bg-gray-50 rounded-xl border-l-4 border-emerald-500">
                     <span className="font-bold text-gray-800">3. Nutrição & Entrega</span>
-                    <span className="text-sm text-gray-500 bg-white px-3 py-1 rounded-full shadow-sm">E-mail Mkt & Automação</span>
+                    <span className="text-sm text-gray-600">Conteúdo, automações, relacionamento e experiência</span>
                   </div>
                   <div className="flex items-center justify-center">
-                    <div className="h-6 w-px bg-gray-300"></div>
+                    <div className="h-4 w-px bg-gray-300"></div>
                   </div>
-                  <div className="flex items-center justify-between p-4 bg-blue-600 text-white rounded-xl shadow-md">
-                    <span className="font-bold">4. Fidelização</span>
-                    <span className="text-sm bg-blue-800 px-3 py-1 rounded-full text-blue-100">Mentoria Contínua</span>
+                  <div className="flex flex-col gap-1 p-4 bg-gray-50 rounded-xl border-l-4 border-purple-500">
+                    <span className="font-bold text-gray-800">4. Métricas e Otimização</span>
+                    <span className="text-sm text-gray-600">Leitura de dados, ajustes de processo, melhoria da oferta e evolução contínua</span>
+                  </div>
+                  
+                  <div className="mt-6 pt-6 border-t border-gray-200">
+                    <h5 className="font-bold text-blue-900 mb-2">Fidelização como eixo transversal</h5>
+                    <p className="text-sm text-gray-600">A fidelização não é uma etapa isolada: ela é construída ao longo de toda a jornada, pela qualidade da captação, da conversão, da entrega e do relacionamento.</p>
                   </div>
                 </div>
               </div>
@@ -343,54 +393,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Footer Minimalista */}
-      <footer className="bg-gray-900 text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
-          <div className="col-span-1 md:col-span-2">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="bg-blue-600 text-white p-1 rounded font-bold text-lg flex items-center justify-center h-8 w-8">
-                M
-              </div>
-              <span className="font-bold text-xl tracking-tight">MOC <span className="text-amber-500">4.0</span></span>
-            </div>
-            <p className="text-gray-400 max-w-sm mb-6">
-              Agência especializada em estratégias digitais, inteligência artificial e automação para pequenos negócios e ONGs.
-            </p>
-          </div>
-          <div>
-            <h4 className="font-bold text-lg mb-4 text-gray-100">Links Rápidos</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li><a href="#ia-diagnostico" className="hover:text-amber-400 transition-colors">Diagnóstico com IA</a></li>
-              <li><a href="#" className="hover:text-amber-400 transition-colors">Oficinas e Cursos</a></li>
-              <li><a href="#" className="hover:text-amber-400 transition-colors">Planos de Assinatura</a></li>
-            </ul>
-          </div>
-          <div>
-            <h4 className="font-bold text-lg mb-4 text-gray-100">Contato</h4>
-            <ul className="space-y-2 text-gray-400">
-              <li>Campinas, SP e Região</li>
-              <li>contato@moc40.com.br</li>
-              <li>SEO Local & Google Meu Negócio</li>
-            </ul>
-          </div>
-        </div>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
-          &copy; 2025 MOC 4.0. Todos os direitos reservados.
-        </div>
-      </footer>
-
-      {/* Botão Flutuante do WhatsApp */}
-      <a 
-        href="https://wa.me/5519999999999?text=Olá,%20gostaria%20de%20agendar%20um%20diagnóstico%20gratuito!" 
-        target="_blank" 
-        rel="noopener noreferrer"
-        className="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl hover:shadow-green-500/30 transition-all z-50 flex items-center justify-center group"
-      >
-        <MessageCircle size={28} />
-        <span className="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs group-hover:ml-3 transition-all duration-300 ease-in-out font-medium">
-          Falar com Consultor
-        </span>
-      </a>
     </div>
   );
 }

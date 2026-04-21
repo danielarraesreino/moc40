@@ -19,11 +19,22 @@ export const authorType = defineType({
       },
     }),
     defineField({
+      name: 'role',
+      type: 'string',
+      title: 'Cargo/Função',
+    }),
+    defineField({
       name: 'image',
       type: 'image',
       options: {
         hotspot: true,
       },
+    }),
+    defineField({
+      name: 'topics',
+      type: 'array',
+      title: 'Tópicos/Hashtags',
+      of: [defineArrayMember({type: 'string'})],
     }),
     defineField({
       name: 'bio',

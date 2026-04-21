@@ -4,6 +4,7 @@ import { client } from '@/sanity/lib/client';
 import { PortableText } from '@portabletext/react';
 import { Calendar, ArrowLeft, User } from 'lucide-react';
 import { notFound } from 'next/navigation';
+import BlogCTA from '@/components/BlogCTA';
 
 export const revalidate = 60; // SSR with Revalidation
 
@@ -185,18 +186,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
       </div>
       
       {/* CTA Footer */}
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 mt-20">
-        <div className="bg-gradient-to-br from-blue-900 to-blue-950 rounded-3xl p-8 sm:p-12 text-center shadow-xl relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-amber-500/20 rounded-full blur-3xl -mr-20 -mt-20"></div>
-          <h3 className="text-2xl font-bold text-white mb-4 relative z-10">Precisando de resultados reais com Inteligência Digital?</h3>
-          <p className="text-blue-200 mb-8 max-w-xl mx-auto relative z-10">
-            Fale com nossos consultores hoje e descubra como o método MOC 4.0 pode ser implementado no seu nicho.
-          </p>
-          <a href="https://wa.me/5519981121117" target="_blank" rel="noopener noreferrer" className="inline-flex bg-amber-500 hover:bg-amber-400 text-blue-950 font-bold px-8 py-4 rounded-full shadow-lg transition-transform hover:-translate-y-1 relative z-10">
-            Chamar no WhatsApp
-          </a>
-        </div>
-      </div>
+      <BlogCTA />
     </article>
   );
 }

@@ -21,6 +21,7 @@ export default function Navbar() {
             <Link href="/lojinha" className="text-green-700 hover:text-green-800 font-bold transition-colors flex items-center gap-1"><Store size={16} /> Loja MOC</Link>
             <Link href="/#solucoes" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Soluções</Link>
             <Link href="/blog" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Blog</Link>
+            <Link href="/equipe" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Equipe</Link>
             <Link href="/#publicos" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Para Quem</Link>
             <Link href="/#metodologia" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Metodologia</Link>
             <Link href="/#ia-diagnostico" className="text-amber-700 hover:text-amber-800 font-medium transition-colors flex items-center gap-1">
@@ -50,6 +51,7 @@ export default function Navbar() {
             <Link href="/lojinha" className="block px-3 py-2 text-base font-bold text-green-700 hover:text-green-800 hover:bg-green-50 flex items-center gap-2"><Store size={18} /> Loja MOC</Link>
             <Link href="/#solucoes" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Soluções</Link>
             <Link href="/blog" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Blog</Link>
+            <Link href="/equipe" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Equipe</Link>
             <Link href="/#publicos" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Para Quem</Link>
             <Link href="/#metodologia" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Metodologia</Link>
             <Link href="/#ia-diagnostico" className="block px-3 py-2 text-base font-medium text-amber-700 hover:bg-amber-50 flex items-center gap-2">
