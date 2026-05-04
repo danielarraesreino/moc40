@@ -18,9 +18,9 @@ export default function Navbar() {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex space-x-8 items-center">
-            <Link href="/lojinha" className="text-green-700 hover:text-green-800 font-bold transition-colors flex items-center gap-1"><Store size={16} /> Loja MOC</Link>
+            {/* <Link href="/lojinha" className="text-green-700 hover:text-green-800 font-bold transition-colors flex items-center gap-1"><Store size={16} /> Loja MOC</Link> */}
             <Link href="/#solucoes" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Soluções</Link>
-            <Link href="/blog" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Blog</Link>
+            {/* <Link href="/blog" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Blog</Link> */}
             <Link href="/equipe" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Equipe</Link>
             <Link href="/#publicos" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Para Quem</Link>
             <Link href="/#metodologia" className="text-gray-600 hover:text-blue-600 font-medium transition-colors">Metodologia</Link>
@@ -48,9 +48,9 @@ export default function Navbar() {
       {isMenuOpen && (
         <div className="md:hidden bg-white border-t">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-            <Link href="/lojinha" className="block px-3 py-2 text-base font-bold text-green-700 hover:text-green-800 hover:bg-green-50 flex items-center gap-2"><Store size={18} /> Loja MOC</Link>
+            {/* <Link href="/lojinha" className="block px-3 py-2 text-base font-bold text-green-700 hover:text-green-800 hover:bg-green-50 flex items-center gap-2"><Store size={18} /> Loja MOC</Link> */}
             <Link href="/#solucoes" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Soluções</Link>
-            <Link href="/blog" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Blog</Link>
+            {/* <Link href="/blog" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Blog</Link> */}
             <Link href="/equipe" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Equipe</Link>
             <Link href="/#publicos" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Para Quem</Link>
             <Link href="/#metodologia" className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-blue-600 hover:bg-gray-50">Metodologia</Link>

@@ -104,7 +104,7 @@ export default async function EquipePage() {
                   </div>
 
                   <Link 
-                    href={`https://wa.me/5519981121117?text=Olá%20${member.name},%20vi%20seu%20perfil%20no%20site%20da%20MOC%204.0!`}
+                    href={`https://wa.me/${member.name === 'Daniel Arraes Reino' ? '5519993257342' : '5519981121117'}?text=Olá%20${member.name},%20vi%20seu%20perfil%20no%20site%20da%20MOC%204.0!`}
                     target="_blank"
                     className="inline-flex items-center gap-2 bg-blue-900 hover:bg-blue-800 text-white font-bold py-3 px-6 rounded-2xl shadow-md transition-all hover:-translate-y-1"
                   >
